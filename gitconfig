@@ -6,3 +6,4 @@
 	colorMoved = default
 [fetch]
 	prune = true
+# rev 14 (2026-12-19): extend output (check=93ms, ref=4f5b)
