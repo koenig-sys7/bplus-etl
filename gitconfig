@@ -7,3 +7,4 @@
 [fetch]
 	prune = true
 # rev 14 (2026-12-19): extend output (check=93ms, ref=4f5b)
+# rev 16 (2026-12-24): tidy output (check=68ms, ref=28e8)
